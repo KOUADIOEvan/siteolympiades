@@ -1,0 +1,326 @@
+
+nav ul {
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    padding-left: 10px;
+    padding: 5px;
+    background-color: white;
+    margin-bottom: 50px;
+    border: 5px solid red;
+}
+ 
+nav ul li {
+    list-style: none;  
+    padding-right: 20px;
+    box-shadow: 1px 1px 1px 1px rgb(210, 207, 207);
+    
+}
+
+a {
+  text-decoration: none;
+}
+
+a.bouton {
+  font-size: 18px;
+  padding-left: 20px;
+  margin-right: 20px;
+  transition: font-size 0.3, box-shadow 0.3;
+  padding: 5px 10px;
+}
+
+a.bouton:hover {
+  font-size: 22px;
+}
+
+
+.nord {
+  width: 20px;
+}
+
+.onisep {
+  width: 45px;
+}
+
+.renault {
+  width: 110px;
+}
+
+.landes {
+  width: 50px;
+}
+
+
+
+
+h3 {
+  padding-right: 500px;
+}
+
+body {
+  background: linear-gradient(to right, #00596d, #a00303);
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex; 
+  flex-direction: column;   
+  margin: 0;
+}
+
+ 
+
+ 
+h1 {
+    color: rgb(0, 13, 95);
+}
+ 
+.Présentation {
+  background-color: white;
+  border-radius: 20px;
+  padding: 75px;
+  box-shadow:
+    0 30px 60px rgba(16,24,40,0.12),     
+    0 2px 0 rgba(255,255,255,0.6) inset;  
+  display: grid;
+  grid-template-columns: 320px 1fr;      
+  gap: 28px;
+  align-items: center;
+  border: 1px solid rgba(255,255,255,0.5);
+  width: 75%;
+  margin: auto;
+  
+}
+
+.LesOlympiades {
+  color: #a00303;
+}
+
+.estrade {
+  rotate: -10deg;
+  border-radius: 50%;
+}
+
+.cercle {
+  height: 300px;
+  width: 300px;
+  background: linear-gradient(to right, #00596d, #a00303);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ 
+}
+
+.info-item {
+  border-radius: 20px;
+  padding: 3px;
+  box-shadow: 1px 1px 1px 1px rgb(210, 207, 207);
+
+}
+
+  
+
+.rouge {
+    color: rgb(255, 2, 2);
+}
+
+.bleu {
+    color: rgb(0, 15, 132);
+}
+
+
+
+footer {
+    height: 50px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    padding-left: 10px;
+    padding: 40px;
+    margin-top: 50px;
+    border: 5px solid darkblue;
+}
+
+.aquitaine {
+  width: 70px;
+
+  
+}
+
+/*Métier*/
+
+.Métiers {
+   background-color: rgb(0, 83, 125);
+  border-radius: 20px;
+  padding: 75px;
+  box-shadow:
+    0 30px 60px rgba(16,24,40,0.12),     
+    0 2px 0 rgba(255,255,255,0.6) inset;  
+  grid-template-columns: 320px 1fr;      
+  gap: 28px;
+  align-items: center;
+  border: 1px solid rgba(255,255,255,0.5);
+  width: 75%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  
+  
+}
+
+.Métiers ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+  padding: 5px;
+  background-color: rgb(0, 83, 125);
+  margin-bottom: 50px;
+  
+}
+
+.Métiers li {
+  width: 220px;
+  border: 1px solid rgb(0, 0, 0); 
+  border-radius: 10px;
+  margin-right: 20px;
+  height: 320px;
+  box-shadow: 1px 1px 1px 1px rgb(210, 207, 207);
+  box-shadow: 1px 1px 1px 1px rgb(210, 207, 207);
+  border-style: none;
+  
+  
+ 
+  
+
+}
+
+.Métiers img {
+  object-fit: cover;
+  width: 100%;
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+  height: 150px;
+ 
+
+
+}
+
+/*Date&lieux*/
+
+.Datelieux {
+  background-color: rgb(23, 1, 1);
+  border-radius: 20px;
+  padding: 75px;
+  box-shadow:
+    0 30px 60px rgba(16,24,40,0.12),     
+    0 2px 0 rgba(195, 195, 195, 0.6) inset;  
+  grid-template-columns: 320px 1fr;      
+  gap: 28px;
+  align-items: center;
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  width: 75%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+
+.Datelieux h1 {
+  color: red;
+}
+
+th {
+  background-color: #00596d;
+  padding: 20px;
+  color: white;
+}
+
+
+.Table td, tr {  
+  border-radius: 5px;
+  padding: 3px;
+  box-shadow: 1px 1px 1px 1px rgb(210, 207, 207);
+  padding: 20px;
+
+} 
+
+div.Table {
+    width: 100%;
+    text-align: center;
+    vertical-align: middle;
+    border-color: black;
+    border-style: none;
+    border-width: none;
+    font-size: large;
+    align-items: center;
+}
+
+/*Inscription*/
+
+.Formulaire {
+  background-color: white;
+  border-radius: 20px;
+  padding: 75px;
+  box-shadow:
+    0 30px 60px rgba(16,24,40,0.12),     
+    0 2px 0 rgba(255,255,255,0.6) inset;  
+  grid-template-columns: 320px 1fr;      
+  gap: 28px;
+  align-items: center;
+  border: 1px solid rgba(255,255,255,0.5);
+  width: 75%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  
+
+}
+
+.formule th, td {
+  text-align: center;
+}
+
+.Formulaire table {
+  border-color: red;
+}
+
+/*Participants*/
+
+.Participer {
+  background-color: white;
+  border-radius: 20px;
+  padding: 75px;
+  box-shadow:
+    0 30px 60px rgba(16,24,40,0.12),     
+    0 2px 0 rgba(255,255,255,0.6) inset;  
+  grid-template-columns: 320px 1fr;      
+  gap: 28px;
+  align-items: center;
+  border: 1px solid rgba(255,255,255,0.5);
+  width: 75%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+.Part td, tr {  
+  border-radius: 5px;
+  padding: 3px;
+  box-shadow: 1px 1px 1px 1px rgb(210, 207, 207);
+  padding: 20px;
+  
+}
+
+div.Part {
+    width: 100%;
+    text-align: center;
+    vertical-align: middle;
+    border-color: black;
+    border-style: none;
+    border-width: none;
+    font-size: large;
+    align-items: center;
+}
